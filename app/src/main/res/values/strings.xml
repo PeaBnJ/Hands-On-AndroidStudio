@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Handson2</string>
+    <string name="placeholder">Loading</string>
+    <string name="increment">Increment</string>
+    <string name="input_placeholder">Masukan nama lagu</string>
+    <string name="input_btn">Tambah</string>
+</resources>
